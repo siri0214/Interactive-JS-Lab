@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer ></script>
+    </head>
+    <body>
+        <header>
+            <h1> <i>JAVASCRIPT </i></h1>
+            <nav>
+                <h2> introduction to JS</h2>
+                <a href="#home">HOME</a>
+                <a href="#varscop">JS Variables & Scope</a>
+                <a href="#functions">JS Functions</a>
+                <a href="#events">JS Events</a>
+                <a href="#triggers">JS Event Triggers</a>
+                <a href="#boxes">JS Popup Boxes</a>
+            </nav>
+        </header>
+        <section id="home">
+            <h1>Let's learn JS</h1>
+        
+            <p>
+                JavaScript is a programming language used to make
+                websites interactive and dynamic.
+            </p>
+
+            <h3>What is JavaScript?</h3>
+
+            <p>
+                HTML creates the structure of a website.
+                CSS styles the website.
+                JavaScript adds functionality and interactivity.
+            </p>
+
+            <h3>What can JavaScript do?</h3>
+
+            <ul>
+                <li>Respond to user actions.</li>
+                <li>Validate forms.</li>
+                <li>Change HTML content.</li>
+                <li>Perform calculations.</li>
+                <li>Create interactive websites.</li>
+            </ul>
+
+            <h3>Example: JavaScript changes HTML</h3>
+
+            <p id="introText">Welcome to my website!</p>
+
+            <button id="changeIntro">Click Me</button>
+        </section>
+        <section id="varscop">
+            <h1>JavaScript Variables & Scope</h1>
+
+            <h2>What are Variables?</h2>
+
+            <p>
+                Variables are containers used to store data.
+                JavaScript provides three ways to declare variables:
+                var, let and const.
+            </p>
+
+            <h3>1. var</h3>
+
+            <p>
+                var is used to declare a variable.
+                It can be redeclared and reassigned.
+            </p>
+
+            <pre>var name = "Ravi";
+            name = "Krishna";
+
+            console.log(name);</pre>
+
+            <h3>2. let</h3>
+
+            <p>
+                let allows you to change the value,
+                but you cannot declare the same variable twice
+                in the same scope.
+            </p>
+
+            <pre>let age = 20;
+        age = 21;
+
+        console.log(age);</pre>
+
+            <h3>3. const</h3>
+
+            <p>
+                const is used for variables that cannot
+                be reassigned after declaration.
+            </p>
+
+            <pre>const country = "India";
+
+        console.log(country);</pre>
+
+            <h3>Try JavaScript Variables</h3>
+
+            <input type="text" id="userName"
+                placeholder="Enter your name">
+
+            <button id="showName">Show Name</button>
+
+            <p id="nameOutput"></p>
+
+            <h2>What is Scope?</h2>
+
+            <p>
+            Scope determines where a variable can be accessed.
+            JavaScript has global scope, function scope
+            and block scope.
+            </p>
+        </section>
+
+        <section id="functions">
+            <h1>JavaScript Functions</h1>
+
+            <h2>What is a Function?</h2>
+
+            <p>
+                A function is a reusable block of code
+                designed to perform a particular task.
+            </p>
+
+            <h3>Function Syntax</h3>
+
+            <pre>function greet() {
+            console.log("Hello!");
+        }
+
+        greet();</pre>
+
+        <h3>Function with Parameters</h3>
+
+        <pre>function add(a, b) {
+        return a + b;
+        }
+
+        add(10, 20);</pre>
+
+            <h3>Try a Function</h3>
+
+            <input type="number" id="num1"
+                placeholder="Enter first number">
+
+            <input type="number" id="num2"
+                placeholder="Enter second number">
+
+            <button id="addButton">Add Numbers</button>
+
+            <p id="sumOutput"></p>
+        </section>
+        <section id="events">
+            <h1>JavaScript Events</h1>
+
+            <h2>What are Events?</h2>
+
+            <p>
+                Events are actions that happen in the browser.
+                JavaScript can respond to these actions.
+            </p>
+
+            <h3>Common Events</h3>
+
+            <ul>
+                <li>click – When an element is clicked.</li>
+                <li>mouseover – When the mouse moves over an element.</li>
+                <li>change – When an input value changes.</li>
+                <li>keydown – When a keyboard key is pressed.</li>
+            </ul>
+
+            <h3>Example: Click Event</h3>
+
+            <button id="eventButton">Click Here</button>
+
+            <p id="eventOutput">Waiting for click...</p>
+
+            <h3>Example: Input Event</h3>
+
+            <input type="text" id="liveInput"
+                placeholder="Type something">
+
+            <p id="liveOutput">Your text will appear here.</p>
+        </section>
+        <section id="triggers">
+            <h1>JavaScript Event Triggers</h1>
+
+            <h2>What are Event Triggers?</h2>
+
+            <p>
+                An event trigger is an action that causes
+                an event handler to execute.
+            </p>
+
+            <h3>1. Mouse Click Trigger</h3>
+
+            <button id="clickTrigger">Click Me</button>
+
+            <p id="clickOutput"></p>
+
+            <h3>2. Mouseover Trigger</h3>
+
+            <div id="hoverBox">
+                Move your mouse over me!
+            </div>
+
+            <h3>3. Keyboard Trigger</h3>
+
+            <input type="text" id="keyInput"
+                placeholder="Press any key">
+
+            <p id="keyOutput"></p>
+        </section>
+        <section id="boxes">
+            <h1>JavaScript Popup Boxes</h1>
+
+            <h2>What are Popup Boxes?</h2>
+
+            <p>
+                Popup boxes are used to display messages
+                or collect information from users.
+            </p>
+
+            <h3>1. Alert Box</h3>
+
+            <p>Displays a message to the user.</p>
+
+            <button id="alertButton">Show Alert</button>
+
+            <h3>2. Confirm Box</h3>
+
+            <p>Asks the user to confirm an action.</p>
+
+            <button id="confirmButton">Show Confirm</button>
+
+            <p id="confirmOutput"></p>
+
+            <h3>3. Prompt Box</h3>
+
+            <p>Asks the user to enter information.</p>
+            <button id="promptButton">Show button</button>
+            <p id="promptOutput"></p>
+        </section>   
+    </body>
+</html>
