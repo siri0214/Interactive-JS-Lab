@@ -1,34 +1,128 @@
-nav{
-    background-color: black;
-    padding:20px;
-    display: flex;
-    gap: 20px;
-    justify-content: space-between;
-    align-items:center;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
 }
-nav h2{
-    color:white;
-}
-nav a{
-    color:white;
-    text-decoration:none;
 
-}
-h1{
+header {
+    background-color: #28704b;
+    color: white;
     text-align: center;
-    background-color: white;
-    font-family:italic;
+    padding: 20px;
+}
 
+nav {
+    background-color: #333;
+    padding: 12px;
+    text-align: center;
 }
-body{
-    background-color:rgb(180,180,180);
-    font-family: Arial, Helvetica, sans-serif;
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
 }
-html{
-    scroll-behavior: smooth;
+
+nav a:hover {
+    color: yellow;
 }
-section{
-    min-height: 100vh;
-    padding:50px;
-    scroll-margin-top: 140px;
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #28704b;
+}
+
+button {
+    background-color: #28704b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #1b4d33;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+#mouseBox {
+    background-color: lightblue;
+    padding: 25px;
+    width: 250px;
+    text-align: center;
+    border: 1px solid #555;
+}
+
+#foodMenu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.food {
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.food h3 {
+    color: #28704b;
+}
+
+#cart {
+    background-color: #f8f8f8;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.cartItem {
+    background-color: white;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 600px) {
+    nav a {
+        margin: 5px;
+    }
+
+    section {
+        margin: 10px;
+    }
+
+    .food {
+        width: 100%;
+    }
+
+    #mouseBox {
+        width: auto;
+    }
 }

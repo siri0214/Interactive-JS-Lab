@@ -1,250 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
     <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
+        <title>Campus Canteen</title>
         <link rel="stylesheet" href="style.css">
-        <script src="script.js" defer ></script>
+        <script src="script.js" defer></script>
     </head>
     <body>
+
         <header>
-            <h1> <i>JAVASCRIPT </i></h1>
-            <nav>
-                <h2> introduction to JS</h2>
-                <a href="#home">HOME</a>
-                <a href="#varscop">JS Variables & Scope</a>
-                <a href="#functions">JS Functions</a>
-                <a href="#events">JS Events</a>
-                <a href="#triggers">JS Event Triggers</a>
-                <a href="#boxes">JS Popup Boxes</a>
-            </nav>
+            <h1>RGUKT Campus Canteen</h1>
+            <p>Welcome to our campus food ordering website</p>
         </header>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#variables">Variables</a>
+            <a href="#functions">Functions</a>
+            <a href="#events">Events</a>
+            <a href="#triggers">Event Triggers</a>
+            <a href="#popups">Popup Boxes</a>
+            <a href="#menu">Food Menu</a>
+        </nav>
+
         <section id="home">
-            <h1>Let's learn JS</h1>
-        
-            <p>
-                JavaScript is a programming language used to make
-                websites interactive and dynamic.
-            </p>
-
-            <h3>What is JavaScript?</h3>
-
-            <p>
-                HTML creates the structure of a website.
-                CSS styles the website.
-                JavaScript adds functionality and interactivity.
-            </p>
-
-            <h3>What can JavaScript do?</h3>
-
-            <ul>
-                <li>Respond to user actions.</li>
-                <li>Validate forms.</li>
-                <li>Change HTML content.</li>
-                <li>Perform calculations.</li>
-                <li>Create interactive websites.</li>
-            </ul>
-
-            <h3>Example: JavaScript changes HTML</h3>
-
-            <p id="introText">Welcome to my website!</p>
-
-            <button id="changeIntro">Click Me</button>
+            <h2>Welcome to Campus Canteen</h2>
+            <p>Order your favourite food easily from our college canteen.</p>
+            <p>Choose food items, add them to your cart and place your order.</p>
         </section>
-        <section id="varscop">
-            <h1>JavaScript Variables & Scope</h1>
 
-            <h2>What are Variables?</h2>
+        <section id="variables">
+            <h2>1. JavaScript Variables and Scope</h2>
+            <p>This section demonstrates var, let, const and different types of scope.</p>
 
-            <p>
-                Variables are containers used to store data.
-                JavaScript provides three ways to declare variables:
-                var, let and const.
-            </p>
-
-            <h3>1. var</h3>
-
-            <p>
-                var is used to declare a variable.
-                It can be redeclared and reassigned.
-            </p>
-
-            <pre>var name = "Ravi";
-            name = "Krishna";
-
-            console.log(name);</pre>
-
-            <h3>2. let</h3>
-
-            <p>
-                let allows you to change the value,
-                but you cannot declare the same variable twice
-                in the same scope.
-            </p>
-
-            <pre>let age = 20;
-        age = 21;
-
-        console.log(age);</pre>
-
-            <h3>3. const</h3>
-
-            <p>
-                const is used for variables that cannot
-                be reassigned after declaration.
-            </p>
-
-            <pre>const country = "India";
-
-        console.log(country);</pre>
-
-            <h3>Try JavaScript Variables</h3>
-
-            <input type="text" id="userName"
-                placeholder="Enter your name">
-
-            <button id="showName">Show Name</button>
-
-            <p id="nameOutput"></p>
-
-            <h2>What is Scope?</h2>
-
-            <p>
-            Scope determines where a variable can be accessed.
-            JavaScript has global scope, function scope
-            and block scope.
-            </p>
+            <button onclick="showScope()">Explore Variable Scope</button>
+            <p id="scopeResult"></p>
         </section>
 
         <section id="functions">
-            <h1>JavaScript Functions</h1>
+            <h2>2. JavaScript Functions</h2>
+            <p>Functions are reusable blocks of code used to perform a task.</p>
 
-            <h2>What is a Function?</h2>
-
-            <p>
-                A function is a reusable block of code
-                designed to perform a particular task.
-            </p>
-
-            <h3>Function Syntax</h3>
-
-            <pre>function greet() {
-            console.log("Hello!");
-        }
-
-        greet();</pre>
-
-        <h3>Function with Parameters</h3>
-
-        <pre>function add(a, b) {
-        return a + b;
-        }
-
-        add(10, 20);</pre>
-
-            <h3>Try a Function</h3>
-
-            <input type="number" id="num1"
-                placeholder="Enter first number">
-
-            <input type="number" id="num2"
-                placeholder="Enter second number">
-
-            <button id="addButton">Add Numbers</button>
-
-            <p id="sumOutput"></p>
+            <button onclick="showFunctions()">Execute Functions</button>
+            <p id="functionResult"></p>
         </section>
+
         <section id="events">
-            <h1>JavaScript Events</h1>
+            <h2>3. JavaScript Events</h2>
 
-            <h2>What are Events?</h2>
+            <h3>Mouse Event</h3>
+            <div id="mouseBox">
+                Move your mouse over this box
+            </div>
+            <p id="mouseResult"></p>
 
-            <p>
-                Events are actions that happen in the browser.
-                JavaScript can respond to these actions.
-            </p>
+            <h3>Keyboard Event</h3>
+            <input type="text" id="keyboardInput" placeholder="Press any key">
+            <p id="keyboardResult"></p>
 
-            <h3>Common Events</h3>
-
-            <ul>
-                <li>click – When an element is clicked.</li>
-                <li>mouseover – When the mouse moves over an element.</li>
-                <li>change – When an input value changes.</li>
-                <li>keydown – When a keyboard key is pressed.</li>
-            </ul>
-
-            <h3>Example: Click Event</h3>
-
-            <button id="eventButton">Click Here</button>
-
-            <p id="eventOutput">Waiting for click...</p>
-
-            <h3>Example: Input Event</h3>
-
-            <input type="text" id="liveInput"
-                placeholder="Type something">
-
-            <p id="liveOutput">Your text will appear here.</p>
+            <h3>Form Event</h3>
+            <form id="demoForm">
+                <input type="text" id="studentName" placeholder="Enter your name">
+                <button type="submit">Submit</button>
+            </form>
+            <p id="formResult"></p>
         </section>
+
         <section id="triggers">
-            <h1>JavaScript Event Triggers</h1>
+            <h2>4. JavaScript Event Triggers</h2>
 
-            <h2>What are Event Triggers?</h2>
+            <button id="domButton">DOM Event Property</button>
+            <button id="listenerButton">Add Event Listener</button>
+            <button id="removeButton">Remove Event Listener</button>
+            <button id="autoButton">Auto Add to Cart</button>
+            <button id="customButton">Generate Custom Event</button>
 
-            <p>
-                An event trigger is an action that causes
-                an event handler to execute.
-            </p>
+            <p id="triggerResult"></p>
+        </section>
 
-            <h3>1. Mouse Click Trigger</h3>
+        <section id="popups">
+            <h2>5. JavaScript Popup Boxes</h2>
 
-            <button id="clickTrigger">Click Me</button>
+            <button onclick="showAlert()">Alert Box</button>
+            <button onclick="showConfirm()">Confirm Box</button>
+            <button onclick="getCustomerName()">Prompt Box</button>
 
-            <p id="clickOutput"></p>
+            <p id="popupResult"></p>
+        </section>
 
-            <h3>2. Mouseover Trigger</h3>
+        <section id="menu">
+            <h2>6. Food Menu</h2>
+            <p>Select your favourite food and add it to the cart.</p>
 
-            <div id="hoverBox">
-                Move your mouse over me!
+            <input type="text" id="searchFood" placeholder="Search food items">
+
+            <div id="foodMenu">
+                <div class="food">
+                    <h3>Veg Fried Rice</h3>
+                    <p>Price: ₹80</p>
+                    <button class="addButton" data-name="Veg Fried Rice" data-price="80">Add to Cart</button>
+                </div>
+
+                <div class="food">
+                    <h3>Chicken Biryani</h3>
+                    <p>Price: ₹150</p>
+                    <button class="addButton" data-name="Chicken Biryani" data-price="150">Add to Cart</button>
+                </div>
+
+                <div class="food">
+                    <h3>Masala Dosa</h3>
+                    <p>Price: ₹60</p>
+                    <button class="addButton" data-name="Masala Dosa" data-price="60">Add to Cart</button>
+                </div>
+
+                <div class="food">
+                    <h3>Sandwich</h3>
+                    <p>Price: ₹50</p>
+                    <button class="addButton" data-name="Sandwich" data-price="50">Add to Cart</button>
+                </div>
+
+                <div class="food">
+                    <h3>Fresh Juice</h3>
+                    <p>Price: ₹40</p>
+                    <button class="addButton" data-name="Fresh Juice" data-price="40">Add to Cart</button>
+                </div>
             </div>
 
-            <h3>3. Keyboard Trigger</h3>
+            <h2>Shopping Cart</h2>
 
-            <input type="text" id="keyInput"
-                placeholder="Press any key">
+            <div id="cart">
+                <p id="emptyMessage">Your cart is empty.</p>
+                <div id="cartItems"></div>
 
-            <p id="keyOutput"></p>
+                <h3>Subtotal: ₹<span id="subtotal">0</span></h3>
+                <h3>GST (5%): ₹<span id="gst">0</span></h3>
+                <h3>Discount (10%): ₹<span id="discount">0</span></h3>
+                <h2>Final Amount: ₹<span id="finalAmount">0</span></h2>
+
+                <button id="placeOrderButton">Place Order</button>
+                <p id="orderResult"></p>
+            </div>
         </section>
-        <section id="boxes">
-            <h1>JavaScript Popup Boxes</h1>
 
-            <h2>What are Popup Boxes?</h2>
+        <footer>
+            <p>RGUKT Campus Canteen | Student Web Technology Lab Project</p>
+        </footer>
 
-            <p>
-                Popup boxes are used to display messages
-                or collect information from users.
-            </p>
-
-            <h3>1. Alert Box</h3>
-
-            <p>Displays a message to the user.</p>
-
-            <button id="alertButton">Show Alert</button>
-
-            <h3>2. Confirm Box</h3>
-
-            <p>Asks the user to confirm an action.</p>
-
-            <button id="confirmButton">Show Confirm</button>
-
-            <p id="confirmOutput"></p>
-
-            <h3>3. Prompt Box</h3>
-
-            <p>Asks the user to enter information.</p>
-            <button id="promptButton">Show button</button>
-            <p id="promptOutput"></p>
-        </section>   
     </body>
 </html>
